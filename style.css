@@ -72,13 +72,14 @@ nav a{
     align-items: center ;
     justify-content: flex-end;
     gap: 20px ;
+    padding-left: 20px ;
     /* background: blue; */
 }
 
 .nav-izq img{
     border-radius: 50%;
     width: 4.1vw;
-    height: 4.1vw;
+    height: auto  ;
     overflow: hidden;
     object-fit: cover ;
 }
@@ -89,6 +90,7 @@ nav a{
     color: black;
     text-decoration: none;
     cursor: default ;
+    white-space: nowrap;
 }
 
 .nav-izq .verificado{
@@ -616,5 +618,146 @@ body.modal-abierto {
         background: white ;
         border-radius: 20% ;
     }
+
+@media (max-width: 1024px) {
+
+    .nav-izq {
+        flex: 0 0 35%;
+        justify-content: flex-end;
+        gap: 2%;
+    }
+
+    .nav-centro {
+        flex: 0 0 30%;
+    }
+
+    .nav-der {
+        flex: 0 0 35%;
+        justify-content: flex-start;
+        gap: 3%;
+    }
+
+    .nav-izq img {
+        width: 6vw;
+        height: 6vw;
+    }
+
+    .nav-izq a {
+        font-size: 1.5vw;
+        white-space: normal; 
+        line-height: 1.2;
+    }
+
+    .nav-der button img {
+        width: 2.2vw;
+        height: auto;
+    }
+
+}
+
+/* 
+@media (max-width: 1021px) {
+    nav {
+        display: flex ;
+        height: 70px ;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .nav-izq{
+        padding-left: 20px; 
+        width: 35%;
+        height: auto ;
+    }
+
+    .nav-izq img {
+        width: auto ;
+        height: 10px ; 
+    }
+
+    .nav-izq a{
+        font-size: 15px ;
+        white-space: nowrap;
+    }
+
+    .nav-centro {
+        width: 20%;
+        padding: 0px ;
+    }
+
+    .nav-der{
+        display: flex;
+        padding-right: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-izq img {
+        width: 18vw;
+        height: 18vw;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .section-box {
+        flex-direction: column;
+        border-radius: 15px;
+        padding: 20px 10px;
+    }
+
+    .section-izq,
+    .section-der {
+        width: 100%;
+        border-right: none;
+        padding: 10px;
+    }
+    .section-izq ul,
+    .section-der ul {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .section-izq ul li:last-child,
+    .section-der ul li:last-child {
+        grid-column: auto;
+    }
+} */
+
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .section-izq ul,
+    .section-der ul {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-izq img {
+        width: 80px;
+        height: 80px;
+    }
+}
 
 
