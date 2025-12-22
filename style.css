@@ -655,89 +655,137 @@ body.modal-abierto {
 
 }
 
-/* 
-@media (max-width: 1021px) {
+@media (max-width: 770px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
     nav {
-        display: flex ;
-        height: 70px ;
-        padding: 15px 0;
-        gap: 15px;
+        width: 100%;
+        padding: 10px 16px;
+        flex-wrap: wrap;
     }
 
-    .nav-izq{
-        padding-left: 20px; 
-        width: 35%;
-        height: auto ;
+    .nav-izq {
+        width: 100%;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 10px;
     }
 
-    .nav-izq img {
-        width: auto ;
-        height: 10px ; 
+    .nav-izq a {
+        font-size: 1rem;
     }
 
-    .nav-izq a{
-        font-size: 15px ;
-        white-space: nowrap;
+    .nav-der {
+        width: 100%;
+        justify-content: center;
     }
 
-    .nav-centro {
-        width: 20%;
-        padding: 0px ;
-    }
-
-    .nav-der{
+    .nav-der ul {
         display: flex;
-        padding-right: 20px;
+        gap: 12px;
+        padding: 0;
+        margin: 0;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    nav ul {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .nav-izq img {
-        width: 18vw;
-        height: 18vw;
-    }
-
-    main {
-        padding: 10px;
-    }
-
-    h1 {
-        font-size: 28px;
+    header {
+        padding: 20px 16px;
         text-align: center;
     }
 
-    h2 {
-        font-size: 18px;
-        text-align: center;
+    header h1,
+    header h2 {
+        width: 100%;
+    }
+
+    header p {
+        font-size: 0.95rem;
+        line-height: 1.5;
     }
 
     .section-box {
         flex-direction: column;
-        border-radius: 15px;
-        padding: 20px 10px;
+        gap: 20px;
+        padding: 16px;
+        width: 100%;
     }
 
     .section-izq,
     .section-der {
         width: 100%;
-        border-right: none;
-        padding: 10px;
     }
+
     .section-izq ul,
     .section-der ul {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 0;
     }
 
-    .section-izq ul li:last-child,
-    .section-der ul li:last-child {
-        grid-column: auto;
+    .mini-proyectos {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+        padding: 0 16px;
     }
-} */
 
+    .tarjeta-mini-proyecto {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10x;
+        padding: 12px 16px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-izq,
+    .footer-centro,
+    .footer-der {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .footer-der {
+        gap: 12px;
+        background: none ;
+    }
+
+    .footer-der a{
+        background: none;
+    }
+
+    .footer-der a img {
+        height: 32px;
+    }
+
+    .footer-centro p {
+        font-size: 14px;
+    }
+
+    .modal-contenido {
+        width: 90%;
+        max-width: 90%;
+    }
+
+
+}
 
 @media (max-width: 480px) {
 
@@ -759,5 +807,4 @@ body.modal-abierto {
         height: 80px;
     }
 }
-
 
